@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-gradient"></div>
+    <div class="container">
+        <div class="glass-card">
+            <h1 class="visually-hidden">Pomodoro Timer</h1>
+
+            <div class="mode-selector">
+                <button id="pomodoro" class="mode-btn active">Pomodoro</button>
+                <button id="shortBreak" class="mode-btn">Short Break</button>
+                <button id="longBreak" class="mode-btn">Long Break</button>
+            </div>
+
+            <div class="timer-display">
+                <span id="time">05:00</span>
+            </div>
+
+            <div class="controls">
+                <button id="startPause" class="control-btn primary">Start</button>
+                <button id="reset" class="control-btn secondary">Reset</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
